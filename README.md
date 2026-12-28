@@ -4,9 +4,9 @@
 This repository updates current seoul weather information automatically, using OpenWeatherAPI.
 
 current seoul weather
-> current weather: scattered clouds, current temperature: -1.72°CC, current humidity: 66%
+> current weather: clear sky, current temperature: 3.76°CC, current humidity: 33%
 
-update-time: 2026-12-28 00:11:53 (UTC)
+update-time: 2026-12-28 06:20:28 (UTC)
 
 ---
 It is managed by auto update-bot.
